@@ -11,8 +11,8 @@ building llm agents, data systems, and applied ml.
 - web tooling (typescript, react)
 
 **up next**
-- `software-factory-template`: clean-room template for agentic workflows
-- financial-data xbrl agent
+- `zekes-law`: clean-room template for agentic workflows
+- prometheus
 - personal site
 
 **elsewhere**
