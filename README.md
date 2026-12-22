@@ -8,10 +8,10 @@ evaluation harnesses, multi-model CI review — Python/FastAPI, Azure, Databrick
 (Unity Catalog, PySpark), Terraform.
 
 **Building in private**
-- Prometheus — auditable NL2SQL assistant
-- Zeke's Law — agentic-coding verification framework
-- Olympus — multi-agent coordination
+- Prometheus — automatic ontology extracting NL2SQL analytics assistant
+- Zeke's Law — agentic-coding factory verification framework
+- Olympus — multi-agent coordination interface
 
 **Elsewhere**
-- [LinkedIn](https://www.linkedin.com/in/furkan-yel-64103a255/)
+- [LinkedIn](https://www.linkedin.com/in/yelfurk)
 - [X (@zekefy)](https://x.com/zekefy)
