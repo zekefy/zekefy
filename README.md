@@ -4,7 +4,8 @@
 
 AI Engineer & Data Scientist in Stuttgart, Germany. I build reliable AI
 applications, multi-agent data systems, and analytics pipelines for regulated
-enterprise, and explore AI engineering and consulting on the side.
+enterprise, and explore AI engineering through independent projects on the
+side.
 
 **Focus**
 - AI & Agents: LLM & Multi-Agent Architecture, NL2SQL, Evals & Guardrails, Unsupervised ML
