@@ -18,7 +18,6 @@ side.
 - zekes-law — Runs deterministic lint, type, test, contract, and compliance gates, including a fail-closed EU AI Act Annex IV bundle check.
 - zeke-memory — Indexes plain Markdown notes through Basic Memory over MCP and checks frontmatter, wikilinks, index coverage, and secret patterns in CI.
 - agent-viz — Streams a read-only view of coding-agent threads, subagents, and tool calls over server-sent events, redacting secrets before titles or commands leave the server.
-- filing-reconciler — Reconciles US SEC XBRL and EU ESEF filings offline and blocks any narrative number missing from the tool-output provenance ledger.
 
 **Elsewhere**
 - [GitHub](https://github.com/zekefy)
