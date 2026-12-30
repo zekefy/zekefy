@@ -1,25 +1,24 @@
-![banner](banner.png)
+![YEL. Ask your data. Lead your agents.](banner.svg)
 
 ### Furkan Yel
 
-AI Engineer & Data Scientist in Stuttgart, Germany. I build reliable AI
-applications, multi-agent data systems, and analytics pipelines for regulated
-enterprise, and explore AI engineering through independent projects on the
-side.
+AI Engineer & Data Scientist in Stuttgart, Germany. I work on AI applications, multi-agent systems and data pipelines. **YEL** is the name for the tools I build on the side. They are still being built in private.
 
-**Focus**
-- AI & Agents: LLM & Multi-Agent Architecture, NL2SQL, Evals & Guardrails, Unsupervised ML
-- Data & Cloud: Python, SQL, PySpark, R, Azure, Databricks, Power BI
+**What YEL makes**
+
+- **Prometheus** answers questions about your database. It writes the SQL, shows it to you and replies with a sentence, a table or a chart. If a figure doesn't match the query result, the answer is blocked.
+- **Argus** prepares the data for Prometheus. It studies a database without changing it and drafts what the tables and KPIs mean. A person approves the draft.
+- **Olympus** is a self-hosted chat for people and AI agents from different providers. Give an agent a task and follow it on the board.
+- **Zeke's Law** is a repository template for teams whose coding agents write most of the code. A person writes the task and a person reviews the result.
+
+Smaller projects: **zeke-memory**, shared notes that agents read first, and **agent-viz**, a live view of the coding agents on a machine.
+
+**What I work with**
+
+- AI and agents: LLM and multi-agent architecture, NL2SQL, evals and guardrails, unsupervised ML
+- Data and cloud: Python, SQL, PySpark, R, Azure, Databricks, Power BI
 - Engineering: TypeScript, React, FastAPI, CI/CD
 
-**Building in private**
-- prometheus — Returns verified answers from read-only SQL: every displayed number is checked against query output, and unapproved semantic layers fail closed.
-- olympus — Turns an @mention into a task with an owner, state, and thread, with a live board and per-agent limits that pause bots for approval.
-- zekes-law — Runs deterministic lint, type, test, contract, and compliance gates, including a fail-closed EU AI Act Annex IV bundle check.
-- zeke-memory — Indexes plain Markdown notes through Basic Memory over MCP and checks frontmatter, wikilinks, index coverage, and secret patterns in CI.
-- agent-viz — Streams a read-only view of coding-agent threads, subagents, and tool calls over server-sent events, redacting secrets before titles or commands leave the server.
+**Talk to me**
 
-**Elsewhere**
-- [GitHub](https://github.com/zekefy)
-- [LinkedIn](https://www.linkedin.com/in/yelfurk/)
-- [X (@zekefy)](https://x.com/zekefy)
+[LinkedIn](https://www.linkedin.com/in/yelfurk/) · [X](https://x.com/zekefy)
